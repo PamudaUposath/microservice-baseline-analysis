@@ -1,0 +1,12 @@
+service,load,workload
+adservice,45.27575,59.8645
+cartservice,76.0,100.0
+checkoutservice,2.0,4.0
+currencyservice,234.0,314.0
+emailservice,2.0,4.0
+frontend,40.0,52.0
+frontend-external,40.0,52.0
+paymentservice,2.0,4.0
+productcatalogservice,423.0,565.0
+recommendationservice,56.0,74.0
+shippingservice,20.03025,28.0

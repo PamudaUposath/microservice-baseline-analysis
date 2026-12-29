@@ -1,0 +1,4 @@
+split,train,calibrate,test,cases,scenarios,cases_RE1,cases_RE2,cases_RE3
+pilot 720 s,360,180,180,410,127,50,270,90
+medium 480 s,240,120,120,510,147,150,270,90
+short 360 s,180,90,90,735,192,375,270,90

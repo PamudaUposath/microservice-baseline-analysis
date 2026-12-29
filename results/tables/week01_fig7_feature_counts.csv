@@ -1,0 +1,10 @@
+dataset,features_A_median,features_A_min,features_A_max,features_B_median,features_B_min,features_B_max
+RE1-OB,24.0,24,25,33.0,25,35
+RE1-SS,30.0,30,31,29.0,27,32
+RE1-TT,128.0,128,128,88.0,70,110
+RE2-OB,40.0,37,44,34.0,30,35
+RE2-SS,53.0,52,56,23.0,21,27
+RE2-TT,271.0,271,273,91.0,69,105
+RE3-OB,34.0,34,67,34.0,34,34
+RE3-SS,52.0,51,78,29.0,29,30
+RE3-TT,230.0,230,232,86.0,64,90

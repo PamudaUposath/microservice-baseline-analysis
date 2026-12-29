@@ -1,0 +1,23 @@
+check,value
+cases,735
+scenarios,192
+fewest repetitions in a scenario,3
+most repetitions in a scenario,6
+cases with injection outside the run,0
+cases with gaps in time,0
+cases with duplicate times,0
+cases with infinite values,0
+cases with non-numeric columns,0
+fewest normal rows,360
+cases with under 720 normal rows,325
+cases with under 300 rows after injection,4
+fewest rows after injection,210
+unassigned features,0
+cases with columns of another application,4
+cases with no error columns,27
+cases with empty columns,79
+cases with over 20% of all cells missing,4
+cases with columns empty in the normal period,186
+scenarios whose repetitions have different columns,165
+cases sharing recorded seconds with an earlier case,1
+cases starting within 60 s after the previous run ended,129
