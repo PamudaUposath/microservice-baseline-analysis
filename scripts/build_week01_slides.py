@@ -68,14 +68,13 @@ def table(s, rows, x, y, widths, row_h, size=16):
             write(c.text_frame, [str(value)], size, WHITE if i == 0 else INK, bold=i == 0 or j == 0, gap=0)
 
 
-def figure(s, name, alt):
+def figure(s, name, alt, top=1.2, height=6.15, crop=.085, crop_bottom=0):
     """Place a figure without its own title strip, because the slide has a title."""
-    path, crop = FIGURES / name, .085
+    path = FIGURES / name
     w, h = Image.open(path).size
-    height = 6.15
-    width = height * w / (h * (1 - crop))
-    pic = s.shapes.add_picture(str(path), Inches((13.333 - width) / 2), Inches(1.2), Inches(width), Inches(height))
-    pic.crop_top = crop
+    width = height * w / (h * (1 - crop - crop_bottom))
+    pic = s.shapes.add_picture(str(path), Inches((13.333 - width) / 2), Inches(top), Inches(width), Inches(height))
+    pic.crop_top, pic.crop_bottom = crop, crop_bottom
     pic._element.nvPicPr.cNvPr.set("descr", alt)
 
 
@@ -147,18 +146,19 @@ s = slide("Some cases need a rule before they are used as baselines", f"""
 I have not removed anything. These are the problems that need a rule next week.
 The most important one for RQ1 is the overlap. Sock Shop orders disk repetition 2 starts {shared.later_start_after_earlier_injection_s} seconds after the fault in repetition 1, and they share {shared.shared_seconds} seconds of the same data. So part of its normal period may show recovery.
 Repetitions often have different columns, so I must use the columns that they share.
+The heat map shows missing values. Darker blue means more are missing.
 In RE3 Train Ticket, about a third of latency values are missing, so response-only results may be weaker there because of the recording.
 {n['cases with columns of another application']} cases contain columns from a different application. The foreign columns are mostly empty.
-RE1 has no disk or socket metrics, so RE1 and RE2 disk results are not directly comparable.
+The grey cells show that RE1 has no disk or socket metrics, so RE1 and RE2 disk results are not directly comparable.
 {n['cases starting within 60 s after the previous run ended']} runs start within one minute of the previous run. I will test whether their early normal data is affected.
 """)
-table(s, [["Problem found", "What it affects"],
-          [f"Two repetitions share {shared.shared_seconds} s of data", "Baseline may contain fault recovery (RQ1)"],
-          [f"Columns differ between repetitions in {n['scenarios whose repetitions have different columns']} of {n['scenarios']} scenarios", "Other-run and pooled-run need common features"],
-          [f"RE3 Train Ticket: {miss.loc['RE3-TT', 'Latency']:.0f}% of latency values missing", "Service response results there"],
-          [f"{n['cases with no error columns']} RE2 cases have no error columns", "Service response features differ between cases"],
-          [f"{n['cases with columns of another application']} cases contain another application's columns", "Feature lists, if used without checking"],
-          ["RE1 has no disk or socket metrics", "Comparing disk faults between suites (RQ2)"]], .6, 1.4, [6.6, 5.5], .74, 18)
+text(s, ["Missing values (%) by dataset part and metric type, before any imputation"], .6, 1.1, 12.1, .4, 16, color=MUTED)
+figure(s, "week01_fig3_missing_values.png", "Heat map of the percentage of missing values by dataset part and metric type. RE3 Train Ticket is highest: "
+       f"{miss.loc['RE3-TT', 'Latency']:.0f}% of latency and {miss.loc['RE3-TT', 'Errors']:.0f}% of error values.", top=1.55, height=4.3, crop=.155, crop_bottom=.085)
+text(s, [f"Two repetitions share {shared.shared_seconds} s of data",
+         f"Columns differ between repetitions in {n['scenarios whose repetitions have different columns']} of {n['scenarios']} scenarios"], .6, 6.1, 6.2, 1, 17)
+text(s, [f"{n['cases with no error columns']} RE2 cases have no error columns",
+         f"{n['cases with columns of another application']} cases contain another application's columns"], 7.0, 6.1, 5.8, 1, 17)
 
 # 7
 s = slide("Next week: cleaning rules. I need five decisions from you", f"""
