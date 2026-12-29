@@ -249,3 +249,6 @@ __pycache__/
 credentials*
 *.pem
 *.key
+
+# Old copies kept locally, replaced by src/, scripts/, tests/ and results/
+/archive/

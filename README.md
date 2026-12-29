@@ -31,4 +31,5 @@ The audit and the figures each take about one minute.
 | `results/` | Generated figures and tables |
 | `docs/` | Data quality report, decisions, plans |
 | `weekly_progress/` | Slides, findings and progress for each week |
+| `archive/` | Old copies of figures and code. Local only, not in Git |
 | `data/` | Dataset notes. The data itself is not in Git |

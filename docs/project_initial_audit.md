@@ -25,9 +25,9 @@ The folder was inspected before any project file was created or changed.
 | Copy the supplied code to `src/`, `scripts/` and `tests/`, leaving the originals in place | Done |
 | Create `.venv` and `requirements.txt` | Done |
 | Ignore `/RCAEval/`, model files and secrets in Git | Done |
-| Limit pytest to `tests/`, because the copy in `week01_package/` has the same file name | Done, `pytest.ini` |
+| Limit pytest to `tests/`, because the original copy, now in `archive/`, has the same file name | Done, `pytest.ini` |
 | Put the proposal in `docs/` so that the plan can be checked against it | **Needs the student** |
-| Decide what to do with the root PNG files and `week01_package/` | **Needs approval**, see `docs/dataset_cleanup_plan.md` |
+| Tidy the root folder: old figures and code to `archive/`, `setup-dataset.md` and the prompt to `docs/` | Done later, at the student's request |
 
 ## Changes made to the supplied code
 
