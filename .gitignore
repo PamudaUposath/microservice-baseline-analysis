@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Research datasets
+data/raw/
+data/processed/
+
+# Hugging Face cache
+.cache/
+
+# Python environment
+.venv/
+__pycache__/
+
+# Benchmark code clone (not part of this project)
+/RCAEval/
+
+# Model binaries
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+
+# Secrets
+.env
+.env.*
+credentials*
+*.pem
+*.key
