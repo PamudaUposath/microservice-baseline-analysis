@@ -31,4 +31,6 @@ Script: `scripts/weekly_figures.py --week 1 --data "data/raw/RCAEval"`.
 | 4 | `week01_fig2_normal_data_length.png` | `week01_fig2_normal_data_length.csv` | Rows before injection, groups at 360, 480 and 720 s |
 | 5 | `week01_fig6_normal_variation_all.png` | `week01_fig6_normal_variation_all.csv` | Faulted service, last 360 s before injection, 1.5× mark, jitter seed 42 |
 
-Slides 3 and 6 use `audit_summary.csv`, `week01_fig3_missing_values.csv`, `overlapping_runs.csv`, `cases_most_missing.csv` and `other_app_columns.csv`.
+Slide 6 shows `week01_fig3_missing_values.png`: missing cells as a percentage of recorded cells, before any imputation.
+
+Slides 3, 6, 7 and 8 use `audit_summary.csv`, `week01_fig3_missing_values.csv`, `overlapping_runs.csv`, `cases_most_missing.csv` and `other_app_columns.csv`.

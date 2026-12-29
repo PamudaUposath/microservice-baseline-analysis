@@ -10,12 +10,13 @@ Verify the dataset, set up the project, find data problems, and prepare the firs
 - Virtual environment, Git rules, project guide, plan and decision log
 - Supplied audit code checked and extended; 13 tests pass
 - Seven figures and their tables; data quality report
-- Seven slides with speaker notes, exported to images and checked for overflowing text
+- Eight slides with speaker notes (one more than the usual limit, for the proposed cleaning actions), exported to images and checked for overflowing text
 - Simulator feasibility check (nothing installed) and clean-up plan (nothing deleted)
 
 ## Not done
 
 - The plan was not compared with the proposal, because no copy is in this folder
+- Cleaning rules are proposed in slide 7 but none has been applied
 - No preprocessing, baselines or detection. These are planned for later weeks
 
 ## Problems

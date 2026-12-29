@@ -2,6 +2,8 @@
 
 **Current week:** 01 (30 December 2026). **Next meeting:** 6 January 2027.
 
+**Phase:** dataset auditing and preprocessing planning. No cleaning rule has been applied.
+
 ## Done
 
 Project setup, dataset verification and audit, seven figures, slides, simulator feasibility check, clean-up plan.
